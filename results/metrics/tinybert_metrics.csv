@@ -1,0 +1,2 @@
+model,seed,preprocessing_seed,pretrained_model,best_epoch,best_validation_f1,test_loss,accuracy,precision,recall,f1,training_time_seconds,max_length,batch_size,learning_rate,trainable_parameters
+TinyBERT 4L 312D,25240490,25240490,huawei-noah/TinyBERT_General_4L_312D,4,0.8006379585326954,0.4154095489365535,0.8254593175853019,0.8464285714285714,0.7247706422018348,0.7808896210873146,12.131592750549316,128,32,3e-05,14350874

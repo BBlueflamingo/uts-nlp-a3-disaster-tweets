@@ -1,0 +1,2 @@
+model,seed,preprocessing_seed,best_epoch,best_validation_f1,test_loss,accuracy,precision,recall,f1,training_time_seconds,vocab_size,max_length,d_model,num_heads,num_encoder_layers,feedforward_dim,trainable_parameters
+Lightweight Transformer Encoder,25240490,25240490,11,0.7286585365853658,0.610127349225242,0.7506561679790026,0.7107692307692308,0.7064220183486238,0.7085889570552147,7.317475080490112,10000,64,128,4,2,256,1545218

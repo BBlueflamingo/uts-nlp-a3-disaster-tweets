@@ -1,0 +1,32 @@
+{
+  "seed": 25240490,
+  "split_ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "internal_test": 0.1
+  },
+  "raw_rows": 7613,
+  "splits": {
+    "train": {
+      "rows": 6090,
+      "label_0": 3473,
+      "label_1": 2617,
+      "mean_token_count": 14.822167487684728,
+      "median_token_count": 15.0
+    },
+    "val": {
+      "rows": 761,
+      "label_0": 434,
+      "label_1": 327,
+      "mean_token_count": 15.296977660972404,
+      "median_token_count": 15.0
+    },
+    "test": {
+      "rows": 762,
+      "label_0": 435,
+      "label_1": 327,
+      "mean_token_count": 14.703412073490814,
+      "median_token_count": 14.0
+    }
+  }
+}

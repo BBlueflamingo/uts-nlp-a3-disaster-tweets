@@ -1,0 +1,18 @@
+{
+  "model_name": "DistilBERT base uncased",
+  "model_source": "huggingface_pretrained_checkpoint",
+  "pretrained_model_name": "distilbert/distilbert-base-uncased",
+  "local_model_path": "/data/jinxiao/jinxiao/NLPassignment3/models/hf/distilbert-base-uncased",
+  "download_command_if_missing": "hf download distilbert/distilbert-base-uncased --local-dir models/hf/distilbert-base-uncased",
+  "seed": 25240490,
+  "preprocessing_seed": 25240490,
+  "max_length": 128,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "max_epochs": 5,
+  "early_stopping_patience": 2,
+  "optimizer": "AdamW",
+  "scheduler": "linear_warmup_decay",
+  "checkpoint_dir": "/data/jinxiao/jinxiao/NLPassignment3/checkpoints/distilbert"
+}

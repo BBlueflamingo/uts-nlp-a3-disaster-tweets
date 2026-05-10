@@ -1,0 +1,31 @@
+model:
+  name: lstm
+  type: word_level_sequence_classifier
+data:
+  train_path: data/splits/train.csv
+  validation_path: data/splits/val.csv
+  test_path: data/splits/test.csv
+  text_column: text
+  label_column: target
+tokenization:
+  vocab_size: 10000
+  max_length: 64
+  oov_token: <UNK>
+training:
+  seed: 42
+  batch_size: 64
+  max_epochs: 20
+  early_stopping_patience: 3
+  learning_rate: 0.001
+architecture:
+  embedding_dim: 100
+  hidden_size: 64
+  bidirectional: false
+  dropout: 0.3
+evaluation:
+  primary_metric: f1
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1

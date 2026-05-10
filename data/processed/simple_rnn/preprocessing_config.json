@@ -1,0 +1,8 @@
+{
+  "vocab_size_limit": 10000,
+  "actual_vocab_size": 10000,
+  "max_length": 64,
+  "pad_token": "<PAD>",
+  "unk_token": "<UNK>",
+  "token_pattern": "<url>|<user>|[a-z0-9]+(?:'[a-z]+)?"
+}

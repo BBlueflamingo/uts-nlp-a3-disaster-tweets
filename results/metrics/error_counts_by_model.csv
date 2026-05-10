@@ -1,0 +1,6 @@
+model,false_positive,false_negative,true_positive,true_negative,total_errors
+SimpleRNN,90,123,204,345,213
+LSTM,74,110,217,361,184
+Lightweight Transformer,94,96,231,341,190
+TinyBERT,43,90,237,392,133
+DistilBERT,42,79,248,393,121

@@ -1,0 +1,20 @@
+{
+  "model": "Lightweight Transformer Encoder",
+  "seed": 25240490,
+  "preprocessing_seed": 25240490,
+  "best_epoch": 11,
+  "best_validation_f1": 0.7286585365853658,
+  "test_loss": 0.610127349225242,
+  "accuracy": 0.7506561679790026,
+  "precision": 0.7107692307692308,
+  "recall": 0.7064220183486238,
+  "f1": 0.7085889570552147,
+  "training_time_seconds": 7.317475080490112,
+  "vocab_size": 10000,
+  "max_length": 64,
+  "d_model": 128,
+  "num_heads": 4,
+  "num_encoder_layers": 2,
+  "feedforward_dim": 256,
+  "trainable_parameters": 1545218
+}

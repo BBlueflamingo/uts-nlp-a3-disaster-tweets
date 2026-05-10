@@ -1,0 +1,18 @@
+{
+  "model_name": "Embedding + SimpleRNN",
+  "model_source": "trained_from_scratch",
+  "pretrained_model_required": false,
+  "seed": 25240490,
+  "vocab_size_limit": 10000,
+  "max_sequence_length": 64,
+  "embedding_dim": 100,
+  "hidden_size": 64,
+  "dropout": 0.3,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "max_epochs": 20,
+  "early_stopping_patience": 3,
+  "optimizer": "Adam",
+  "loss_function": "CrossEntropyLoss",
+  "checkpoint_path": "/data/jinxiao/jinxiao/NLPassignment3/checkpoints/simple_rnn.pt"
+}

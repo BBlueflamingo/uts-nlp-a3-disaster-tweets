@@ -1,0 +1,177 @@
+# Preparation Status
+
+## Completed
+
+- Project directories created:
+  - `data/raw`
+  - `data/processed`
+  - `data/splits`
+  - `models/hf`
+  - `configs`
+  - `src`
+  - `results`
+  - `report_assets`
+- Dependencies installed into conda environment `torch121`:
+  - pandas
+  - scikit-learn
+  - kaggle
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pyyaml
+- Raw disaster tweet CSV files prepared:
+  - `data/raw/train.csv`
+  - `data/raw/test.csv`
+- 8:1:1 stratified split generated:
+  - `data/splits/train.csv`
+  - `data/splits/val.csv`
+  - `data/splits/test.csv`
+- Dataset summaries generated:
+  - `data/processed/dataset_summary.json`
+  - `data/processed/split_summary.csv`
+- Hugging Face models downloaded locally:
+  - `models/hf/TinyBERT_General_4L_312D`
+  - `models/hf/distilbert-base-uncased`
+- Local Hugging Face model loading verified with `AutoTokenizer` and `AutoModelForSequenceClassification`.
+- Environment verification script created:
+  - `src/verify_environment.py`
+- First experiment notebook created and executed:
+  - Source notebook: `notebooks/01_simple_rnn_preprocessing.ipynb`
+  - Executed notebook: `notebooks/01_simple_rnn_preprocessing.executed.ipynb`
+  - Model: `Embedding + SimpleRNN`
+  - Seed: `25240490`
+  - Best validation F1: `0.6783`
+  - Internal test F1: `0.6570`
+  - Internal test accuracy: `0.7205`
+  - Internal test precision: `0.6939`
+  - Internal test recall: `0.6239`
+- Second experiment notebook created and executed:
+  - Source notebook: `notebooks/02_lstm.ipynb`
+  - Executed notebook: `notebooks/02_lstm.executed.ipynb`
+  - Model: `Embedding + LSTM`
+  - Seed: `25240490`
+  - Preprocessing seed: `25240490`
+  - Best validation F1: `0.7252`
+  - Internal test F1: `0.7023`
+  - Internal test accuracy: `0.7585`
+  - Internal test precision: `0.7457`
+  - Internal test recall: `0.6636`
+- Third experiment notebook created and executed:
+  - Source notebook: `notebooks/03_lightweight_transformer.ipynb`
+  - Executed notebook: `notebooks/03_lightweight_transformer.executed.ipynb`
+  - Model: `Lightweight Transformer Encoder`
+  - Seed: `25240490`
+  - Preprocessing seed: `25240490`
+  - Best validation F1: `0.7287`
+  - Internal test F1: `0.7086`
+  - Internal test accuracy: `0.7507`
+  - Internal test precision: `0.7108`
+  - Internal test recall: `0.7064`
+  - Trainable parameters: `1,545,218`
+- Fourth experiment notebook created and executed:
+  - Source notebook: `notebooks/04_tinybert.ipynb`
+  - Executed notebook: `notebooks/04_tinybert.executed.ipynb`
+  - Model: `TinyBERT 4L 312D`
+  - Pretrained model: `huawei-noah/TinyBERT_General_4L_312D`
+  - Seed: `25240490`
+  - Preprocessing seed: `25240490`
+  - Best validation F1: `0.8006`
+  - Internal test F1: `0.7809`
+  - Internal test accuracy: `0.8255`
+  - Internal test precision: `0.8464`
+  - Internal test recall: `0.7248`
+  - Trainable parameters: `14,350,874`
+- Fifth experiment notebook created and executed:
+  - Source notebook: `notebooks/05_distilbert.ipynb`
+  - Executed notebook: `notebooks/05_distilbert.executed.ipynb`
+  - Model: `DistilBERT base uncased`
+  - Pretrained model: `distilbert/distilbert-base-uncased`
+  - Seed: `25240490`
+  - Preprocessing seed: `25240490`
+  - Best validation F1: `0.8134`
+  - Internal test F1: `0.8039`
+  - Internal test accuracy: `0.8412`
+  - Internal test precision: `0.8552`
+  - Internal test recall: `0.7584`
+  - Trainable parameters: `66,955,010`
+- Results visualization notebook created and executed:
+  - Source notebook: `notebooks/06_results_visualization.ipynb`
+  - Executed notebook: `notebooks/06_results_visualization.executed.ipynb`
+  - Report-ready comparison table: `results/metrics/report_ready_model_comparison.csv`
+  - Error count table: `results/metrics/error_counts_by_model.csv`
+  - Agreement table: `results/metrics/agreement_with_distilbert.csv`
+  - Misclassification difficulty table: `results/metrics/misclassification_difficulty_by_sample.csv`
+  - Error overlap table: `results/metrics/error_overlap_jaccard.csv`
+  - Difficult example table: `results/metrics/difficult_examples_for_error_analysis.csv`
+  - Qualitative error-analysis example tables:
+    - `results/metrics/all_models_wrong_examples.csv`
+    - `results/metrics/distilbert_false_negative_examples.csv`
+    - `results/metrics/distilbert_false_positive_examples.csv`
+    - `results/metrics/simple_rnn_wrong_distilbert_correct_examples.csv`
+    - `results/metrics/pretrained_models_fix_from_scratch_errors.csv`
+  - New misclassification figures:
+    - `results/figures/misclassification_difficulty_histogram.png`
+    - `results/figures/error_overlap_jaccard_heatmap.png`
+    - `results/figures/disagreement_examples_correctness_matrix.png`
+    - `results/figures/difficult_examples_correctness_matrix.png` (kept as compatibility copy)
+  - Disagreement example table: `results/metrics/disagreement_examples_for_error_analysis.csv`
+  - Figures generated under `results/figures/`
+- Model configuration files created:
+  - `configs/simple_rnn.yaml`
+  - `configs/lstm.yaml`
+  - `configs/transformer.yaml`
+  - `configs/tinybert.yaml`
+  - `configs/distilbert.yaml`
+
+## Dataset Split Summary
+
+| Split | Rows | Label 0 | Label 1 | Label 0 Ratio | Label 1 Ratio |
+|---|---:|---:|---:|---:|---:|
+| Train | 6090 | 3473 | 2617 | 0.5703 | 0.4297 |
+| Validation | 761 | 434 | 327 | 0.5703 | 0.4297 |
+| Internal Test | 762 | 435 | 327 | 0.5709 | 0.4291 |
+
+## Notes
+
+- Kaggle CLI authentication is not available because no `kaggle.json` file was found on this machine. See `DATASET_SOURCES.md` for the official source and mirror source used for local preparation.
+- The official Kaggle `test.csv` has no `target` column, so it is not used for final evaluation metrics.
+- TinyBERT and DistilBERT classification heads are newly initialized when loaded with `AutoModelForSequenceClassification`; this is expected and will be learned during fine-tuning.
+- Current verified conda environment: `torch121`.
+- Verified package versions:
+  - Kaggle API: `1.7.4.5`
+  - PyTorch: `2.6.0+cu118`
+  - Transformers: `4.54.1`
+  - pandas: `2.3.3`
+  - scikit-learn: `1.7.2`
+- Local shell note: `torch.cuda.is_available()` returned `False` on the original non-venus shell.
+- Remote training node verified:
+  - Host: `venus22.ihpc.uts.edu.au`
+  - GPU: 2 x NVIDIA RTX A5500, 24GB each
+  - Driver: `570.144`
+  - `torch.cuda.is_available()` on `venus22`: `True`
+  - `torch.cuda.device_count()` on `venus22`: `2`
+  - `src/verify_environment.py` passed on `venus22` using conda environment `torch121`.
+  - TinyBERT and DistilBERT both completed a minimal forward pass on `cuda:0`.
+- Remote visualization update verified on `venus25.ihpc.uts.edu.au`:
+  - GPU visible through PyTorch: `True`
+  - `notebooks/06_results_visualization.ipynb` executed in-place on `venus25`
+  - Visualization notebook now contains `36` cells and `13` embedded image outputs.
+  - Experiment notebook markdown was sanitized to use neutral experiment descriptions rather than report-writing guidance.
+- Bilingual notebook copies created under `notebooks/bilingual/`:
+  - `notebooks/bilingual/01_simple_rnn_preprocessing_bilingual.ipynb`
+  - `notebooks/bilingual/02_lstm_bilingual.ipynb`
+  - `notebooks/bilingual/03_lightweight_transformer_bilingual.ipynb`
+  - `notebooks/bilingual/04_tinybert_bilingual.ipynb`
+  - `notebooks/bilingual/05_distilbert_bilingual.ipynb`
+  - `notebooks/bilingual/06_results_visualization_bilingual.ipynb`
+  - Original English notebooks were not overwritten.
+- Model resource/loading/configuration sections added to experiment notebooks:
+  - From-scratch models now document that no pretrained checkpoint is required and save config JSON files.
+  - TinyBERT and DistilBERT now document local Hugging Face model paths, download commands, file checks, and fine-tuning parameters.
+  - Config files generated:
+    - `results/metrics/simple_rnn_config.json`
+    - `results/metrics/lstm_config.json`
+    - `results/metrics/lightweight_transformer_config.json`
+    - `results/metrics/tinybert_config.json`
+    - `results/metrics/distilbert_config.json`
+  - Experiment notebooks 1-5 were re-executed on `venus25`; results visualization was re-executed afterward.

@@ -1,0 +1,16 @@
+{
+  "model": "Embedding + SimpleRNN",
+  "best_epoch": 4,
+  "best_validation_f1": 0.6782884310618067,
+  "test_loss": 0.5999447626704619,
+  "accuracy": 0.7204724409448819,
+  "precision": 0.6938775510204082,
+  "recall": 0.6238532110091743,
+  "f1": 0.6570048309178744,
+  "training_time_seconds": 2.4706344604492188,
+  "vocab_size": 10000,
+  "max_length": 64,
+  "embedding_dim": 100,
+  "hidden_size": 64,
+  "trainable_parameters": 1010754
+}

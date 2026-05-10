@@ -1,0 +1,33 @@
+model:
+  name: lightweight_transformer_encoder
+  type: word_level_transformer_classifier
+data:
+  train_path: data/splits/train.csv
+  validation_path: data/splits/val.csv
+  test_path: data/splits/test.csv
+  text_column: text
+  label_column: target
+tokenization:
+  vocab_size: 10000
+  max_length: 64
+  oov_token: <UNK>
+training:
+  seed: 42
+  batch_size: 64
+  max_epochs: 20
+  early_stopping_patience: 3
+  learning_rate: 0.0005
+architecture:
+  d_model: 128
+  num_encoder_layers: 2
+  num_attention_heads: 4
+  feedforward_dim: 256
+  dropout: 0.2
+  pooling: mean
+evaluation:
+  primary_metric: f1
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1

@@ -1,0 +1,2 @@
+model,seed,preprocessing_seed,pretrained_model,best_epoch,best_validation_f1,test_loss,accuracy,precision,recall,f1,training_time_seconds,max_length,batch_size,learning_rate,trainable_parameters
+DistilBERT base uncased,25240490,25240490,distilbert/distilbert-base-uncased,3,0.8133971291866029,0.4377771547929509,0.8412073490813649,0.8551724137931035,0.7584097859327217,0.8038897893030794,62.31438422203064,128,16,2e-05,66955010

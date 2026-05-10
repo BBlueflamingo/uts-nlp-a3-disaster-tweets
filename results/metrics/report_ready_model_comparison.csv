@@ -1,0 +1,6 @@
+display_model,accuracy,precision,recall,f1,best_validation_f1,best_epoch,training_time_seconds,trainable_parameters_m
+SimpleRNN,0.7205,0.6939,0.6239,0.657,0.6783,4,2.47,1.01
+LSTM,0.7585,0.7457,0.6636,0.7023,0.7252,5,2.37,1.04
+Lightweight Transformer,0.7507,0.7108,0.7064,0.7086,0.7287,11,7.32,1.55
+TinyBERT,0.8255,0.8464,0.7248,0.7809,0.8006,4,12.13,14.35
+DistilBERT,0.8412,0.8552,0.7584,0.8039,0.8134,3,62.31,66.96

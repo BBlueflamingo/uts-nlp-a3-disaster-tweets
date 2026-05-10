@@ -1,0 +1,6 @@
+model,agreement_with_distilbert
+SimpleRNN,0.7900262467191601
+LSTM,0.8175853018372703
+Lightweight Transformer,0.8123359580052494
+TinyBERT,0.9238845144356955
+DistilBERT,1.0

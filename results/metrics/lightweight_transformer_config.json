@@ -1,0 +1,21 @@
+{
+  "model_name": "Lightweight Transformer Encoder",
+  "model_source": "trained_from_scratch",
+  "pretrained_model_required": false,
+  "seed": 25240490,
+  "preprocessing_seed": 25240490,
+  "vocab_size": 10000,
+  "max_sequence_length": 64,
+  "d_model": 128,
+  "num_attention_heads": 4,
+  "num_encoder_layers": 2,
+  "feedforward_dim": 256,
+  "dropout": 0.2,
+  "batch_size": 64,
+  "learning_rate": 0.0005,
+  "max_epochs": 20,
+  "early_stopping_patience": 3,
+  "optimizer": "Adam",
+  "loss_function": "CrossEntropyLoss",
+  "checkpoint_path": "/data/jinxiao/jinxiao/NLPassignment3/checkpoints/lightweight_transformer.pt"
+}

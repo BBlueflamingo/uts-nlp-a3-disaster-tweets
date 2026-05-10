@@ -1,0 +1,2 @@
+model,seed,preprocessing_seed,best_epoch,best_validation_f1,test_loss,accuracy,precision,recall,f1,training_time_seconds,vocab_size,max_length,embedding_dim,hidden_size,trainable_parameters
+Embedding + LSTM,25240490,25240490,5,0.7252032520325203,0.5762022513104236,0.7585301837270341,0.7457044673539519,0.6636085626911316,0.7022653721682848,2.366029739379883,10000,64,100,64,1042626

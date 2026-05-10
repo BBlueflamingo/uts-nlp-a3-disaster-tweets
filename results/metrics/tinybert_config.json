@@ -1,0 +1,18 @@
+{
+  "model_name": "TinyBERT 4L 312D",
+  "model_source": "huggingface_pretrained_checkpoint",
+  "pretrained_model_name": "huawei-noah/TinyBERT_General_4L_312D",
+  "local_model_path": "/data/jinxiao/jinxiao/NLPassignment3/models/hf/TinyBERT_General_4L_312D",
+  "download_command_if_missing": "hf download huawei-noah/TinyBERT_General_4L_312D --local-dir models/hf/TinyBERT_General_4L_312D",
+  "seed": 25240490,
+  "preprocessing_seed": 25240490,
+  "max_length": 128,
+  "batch_size": 32,
+  "learning_rate": 3e-05,
+  "weight_decay": 0.01,
+  "max_epochs": 5,
+  "early_stopping_patience": 2,
+  "optimizer": "AdamW",
+  "scheduler": "linear_warmup_decay",
+  "checkpoint_dir": "/data/jinxiao/jinxiao/NLPassignment3/checkpoints/tinybert"
+}

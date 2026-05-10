@@ -1,0 +1,18 @@
+{
+  "model": "Embedding + LSTM",
+  "seed": 25240490,
+  "preprocessing_seed": 25240490,
+  "best_epoch": 5,
+  "best_validation_f1": 0.7252032520325203,
+  "test_loss": 0.5762022513104236,
+  "accuracy": 0.7585301837270341,
+  "precision": 0.7457044673539519,
+  "recall": 0.6636085626911316,
+  "f1": 0.7022653721682848,
+  "training_time_seconds": 2.366029739379883,
+  "vocab_size": 10000,
+  "max_length": 64,
+  "embedding_dim": 100,
+  "hidden_size": 64,
+  "trainable_parameters": 1042626
+}

@@ -1,0 +1,27 @@
+model:
+  name: tinybert_4l_312d
+  type: hf_sequence_classifier
+  pretrained_model_name: huawei-noah/TinyBERT_General_4L_312D
+  local_model_path: models/hf/TinyBERT_General_4L_312D
+data:
+  train_path: data/splits/train.csv
+  validation_path: data/splits/val.csv
+  test_path: data/splits/test.csv
+  text_column: text
+  label_column: target
+tokenization:
+  max_length: 128
+training:
+  seed: 42
+  batch_size: 32
+  max_epochs: 5
+  learning_rate: 0.00003
+  weight_decay: 0.01
+  best_checkpoint_metric: f1
+evaluation:
+  primary_metric: f1
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1

@@ -1,0 +1,2 @@
+model,best_epoch,best_validation_f1,test_loss,accuracy,precision,recall,f1,training_time_seconds,vocab_size,max_length,embedding_dim,hidden_size,trainable_parameters
+Embedding + SimpleRNN,4,0.6782884310618067,0.5999447626704619,0.7204724409448819,0.6938775510204082,0.6238532110091743,0.6570048309178744,2.4706344604492188,10000,64,100,64,1010754
