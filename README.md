@@ -79,8 +79,8 @@ experiments ran on a single NVIDIA RTX A5500 (24 GB).
 
 ```bash
 # 0. Clone the repo and enter the project root
-git clone <REPO URL>
-cd <repo-name>
+git clone https://github.com/BBlueflamingo/uts-nlp-a3-disaster-tweets.git
+cd uts-nlp-a3-disaster-tweets
 
 # 1. (Optional) Create a fresh conda environment
 conda create -n torch121 python=3.10 -y
